@@ -18,7 +18,7 @@ The page is `index.html`, with no build step. Keep `aeldara.css`, `aeldara.js` a
 
 1. Go to **Settings > Pages** in this repo.
 2. Under **Build and deployment**, set the source to **Deploy from a branch**, then pick `main` and `/ (root)`.
-3. Save. The page appears at `https://bmg50barrett.github.io/Critical-Hits-and-Misses/` after a minute or two.
+3. Save. The page appears at `https://crit.duckweed.dev/` after a minute or two.
 
 The table data is built into the page, and the fonts (IM Fell English and Crimson Pro) are in `fonts/`, so it works offline.
 
