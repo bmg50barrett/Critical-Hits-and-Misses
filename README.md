@@ -14,13 +14,13 @@ Open the folds at the bottom for how the tables are meant to be used and for not
 
 ## Running it
 
-It's a single self-contained file, `index.html`, with no build step and no dependencies. Open it in any browser, or serve it with GitHub Pages:
+The page is `index.html`, with no build step. Keep `aeldara.css`, `aeldara.js` and `fonts/` beside it: they are the look, the top bar and the two themes (Parchment and Lamplight) shared by Duckweed's D&D Tools, copied from Dungeon-Maker, and `node tests/style.test.js` checks they have not drifted. Open the page in any browser, or serve it with GitHub Pages:
 
 1. Go to **Settings > Pages** in this repo.
 2. Under **Build and deployment**, set the source to **Deploy from a branch**, then pick `main` and `/ (root)`.
 3. Save. The page appears at `https://bmg50barrett.github.io/Critical-Hits-and-Misses/` after a minute or two.
 
-The table data is built into the page, so it works offline. The fonts (IM Fell English and Crimson Pro) load from Google Fonts; without a connection the page falls back to a plain serif.
+The table data is built into the page, and the fonts (IM Fell English and Crimson Pro) are in `fonts/`, so it works offline.
 
 ## License
 
